@@ -32,7 +32,7 @@ Main findings:
 - LoRA's improvement over each of the other three models is significant on every domain under a paired bootstrap (2,000 resamples, 95% intervals).
 - Fine-tuned models lose more performance on unseen domains than prompted ones; the error analysis shows this comes mainly from missed aspects, not from wrong sentiment.
 
-Full tables (per-class F1, seed variation, bootstrap intervals, error categories) are in [`results/`](results/).
+Full tables (per-class F1, seed variation, bootstrap intervals, error categories) are in [`results/`](results/). The 7B model was also run once with 4-bit NF4 quantisation; those results are in [`results/table_qwen7b_4bit.csv`](results/table_qwen7b_4bit.csv).
 
 ![F1 by domain (single runs, seed 42)](results/figure_f1_by_domain.png)
 
