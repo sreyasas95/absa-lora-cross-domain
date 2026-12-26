@@ -1,0 +1,17 @@
+model,set,POS,NEG,NEU,macro_f1
+Qwen-1.5B prompted,Restaurant_Test,0.505,0.407,0.053,0.322
+Qwen-1.5B prompted,Laptop_Test,0.501,0.563,0.137,0.4
+Qwen-1.5B prompted,Books_Test,0.289,0.265,0.007,0.187
+Qwen-1.5B prompted,Hotel_Test,0.497,0.458,0.0,0.318
+Qwen-7B prompted,Restaurant_Test,0.611,0.43,0.098,0.38
+Qwen-7B prompted,Laptop_Test,0.605,0.566,0.179,0.45
+Qwen-7B prompted,Books_Test,0.406,0.27,0.017,0.231
+Qwen-7B prompted,Hotel_Test,0.628,0.617,0.0,0.415
+BERT fine-tuned,Restaurant_Test,0.707,0.539,0.0,0.415
+BERT fine-tuned,Laptop_Test,0.646,0.45,0.0,0.365
+BERT fine-tuned,Books_Test,0.29,0.215,0.0,0.168
+BERT fine-tuned,Hotel_Test,0.679,0.395,0.0,0.358
+Qwen-1.5B + LoRA,Restaurant_Test,0.74,0.626,0.483,0.616
+Qwen-1.5B + LoRA,Laptop_Test,0.714,0.638,0.129,0.494
+Qwen-1.5B + LoRA,Books_Test,0.484,0.299,0.0,0.261
+Qwen-1.5B + LoRA,Hotel_Test,0.711,0.578,0.0,0.43

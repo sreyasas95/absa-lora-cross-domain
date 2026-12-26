@@ -1,0 +1,9 @@
+model,set,runs,mean_f1,sd_f1
+BERT fine-tuned,Restaurant_Test,3,0.68,0.013
+BERT fine-tuned,Laptop_Test,3,0.592,0.027
+BERT fine-tuned,Books_Test,3,0.286,0.02
+BERT fine-tuned,Hotel_Test,3,0.675,0.01
+Qwen-1.5B + LoRA,Restaurant_Test,3,0.713,0.006
+Qwen-1.5B + LoRA,Laptop_Test,3,0.672,0.007
+Qwen-1.5B + LoRA,Books_Test,3,0.437,0.012
+Qwen-1.5B + LoRA,Hotel_Test,3,0.719,0.014

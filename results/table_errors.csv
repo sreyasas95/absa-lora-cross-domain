@@ -1,0 +1,9 @@
+model,set,correct,missed,wrong sentiment,invented,not in sentence,boundary,unreadable answer
+Qwen-1.5B prompted,Restaurant_Test,485,442,101,521,20.0,58,33.0
+Qwen-1.5B prompted,Laptop_Test,351,179,96,306,18.0,49,6.0
+Qwen-7B prompted,Restaurant_Test,660,263,92,553,7.0,73,5.0
+Qwen-7B prompted,Laptop_Test,437,161,38,373,9.0,40,9.0
+BERT fine-tuned,Restaurant_Test,772,173,61,286,0.0,83,0.0
+BERT fine-tuned,Laptop_Test,353,228,28,126,0.0,72,0.0
+Qwen-1.5B + LoRA,Restaurant_Test,787,238,47,223,10.0,36,0.0
+Qwen-1.5B + LoRA,Laptop_Test,423,207,25,106,0.0,26,0.0
