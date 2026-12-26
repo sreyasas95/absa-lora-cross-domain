@@ -1,0 +1,6 @@
+model,set,precision,recall,f1,sentences_per_second
+Qwen-7B prompted (4-bit NF4),Restaurant_Dev,0.527,0.61,0.565,
+Qwen-7B prompted (4-bit NF4),Restaurant_Test,0.516,0.608,0.558,7.2
+Qwen-7B prompted (4-bit NF4),Laptop_Test,0.527,0.65,0.582,
+Qwen-7B prompted (4-bit NF4),Books_Test,0.343,0.414,0.375,
+Qwen-7B prompted (4-bit NF4),Hotel_Test,0.582,0.715,0.642,
